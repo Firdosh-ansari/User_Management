@@ -1,6 +1,6 @@
 User Management Dashboard
 
-A small React + Vite application implementing a User Management Dashboard used for a front-end coding test.
+A small React + Vite application implementing a User Management Dashboard.
 
 ## Overview
 
